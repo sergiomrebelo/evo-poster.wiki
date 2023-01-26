@@ -2,9 +2,11 @@ This page presents the users' stories and scenarios taken into consideration dur
 
 In summary, the users' stories and scenarios unveil that the development of this system can present two main challenges: exploration; and automation. We observed that since the system is able to identify the most important parts of a given text, it can be also used as a [casual visualization](https://ieeexplore.ieee.org/document/4376134) tool, it can address the secondary challenge of visualisation. 
 
-* __Exploration__ concerns the development of a tool that enables the rapid exploration of new visual and conceptual perspectives (see stories [#1](#1-|-Bertie-Stark), [#3](#3-|-Kirsty-Frazier), and [#5](#5-|-Kamil-Velez)). 
+* __Exploration__ concerns the development of a tool that enables the rapid exploration of new visual and conceptual perspectives (see stories [#1](#1--bertie-stark), [#3](#3--kirsty-frazier), and [#5](#5--kamil-velez)). 
 * __Automation__ concerns the development of a tool that enables the automation of the production of designs (see stories [#2](#2-|-Jeremy-O'Quinn), [#3](#3-|-Kirsty-Frazier), and [#4](#4-|-Amelia-Chase)).
 * __Visualisation__ concerns the development of a tool that enables the visualisation of the most important parts of a given content (see story [#5](#5-|-Kamil-Velez)). 
+
+
 
 
 &nbsp;

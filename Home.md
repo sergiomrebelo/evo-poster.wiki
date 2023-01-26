@@ -12,18 +12,28 @@ The designed [users' stories and scenarios]() clarify the archetypical uses for 
 
 `evo-poster` do this by: 
 
-- using an emotional-recognition approach able __to identify the emotion related with input text__ (either to global level or line) and __identify the most important parts__ of the given considering, that the most important parts of the content were that have more emotions related to it [🚧]
-- __generating poster designs__ (composed of imagery and text) and enable the modification of the visual features of they in specific interface [⚠️] 
-- __evolve the visual features of posters__ taking into consideration a set of typographic aesthetical measures and semantics of text [⚠️] 
+- [ 🚧 ] using an emotional-recognition approach able __to identify the emotion related with input text__ (either to global level or line) and __identify the most important parts__ of the given considering, that the most important parts of the content were that have more emotions related to it
+- [ ⚠️ ] __generating poster designs__ (composed of imagery and text) and enable the modification of the visual features of they in specific interface 
+- [ ⚠️ ] __evolve the visual features of posters__ taking into consideration a set of typographic aesthetical measures and semantics of text
 
 ### Tentative System workflow
-The development of the proposed system comprises the development of 
+The development of the proposed system comprises the development of four modules:
+- __Textual Analysis__ Module (responsible by the emotional recognition and sentence tokenizer of input text)
+- __Generator__ Module (responsible by the generation of poster designs)
+- __Evaluator__ Module (responsible by the evaluation of poster designs)
+- __Evolutionary__ Module (responsible by the emotional recognition and sentence tokenizer of input text)
 
-<img src="https://github.com/sergiomrebelo/evo-poster/blob/main/res/workflow.jpg" width="1000">
+The following image presents a tentative workflow for the system (v160122). One may access to editable version [here](https://miro.com/app/board/uXjVPyYiVO0=/?share_link_id=967513343096).
+
+<img src="https://github.com/sergiomrebelo/evo-poster/blob/main/res/workflow.jpg" width="700">
 
 
 
-### Development Milestones
+## System Development Milestones
 
+* Development and evaluation of [Textual Analysis](https://github.com/sergiomrebelo/evo-poster/milestone/1) module;
+* Development and evaluation of [Generator](https://github.com/sergiomrebelo/evo-poster/milestone/2) module;
+* Development and evaluation of [Evaluator](https://github.com/sergiomrebelo/evo-poster/milestone/3) module;
+* Development and evaluation of [Evolutionary](https://github.com/sergiomrebelo/evo-poster/milestone/4) module.
 
 

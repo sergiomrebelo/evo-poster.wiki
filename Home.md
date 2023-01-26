@@ -5,9 +5,9 @@ This way, the purposed system computationally emulates the workflow of tradition
 
 ## What is evo-poster for?
 Evo-poster is designed to enable the autonomous generation of poster design with both with exploratory and automation purposes. 
+
 The following users' stories clarifies typical uses of the system:
-
-
+> **[Bertie Stark](https://github.com/sergiomrebelo/evo-poster/wiki/Bertie-Stark-(E)) 
 
 
 

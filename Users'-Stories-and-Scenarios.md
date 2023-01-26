@@ -66,7 +66,7 @@ However, TeaLeaf is still a small company that does not have an in-house design 
 ### Scenario
 She needs an approach that from a set of specific guidelines and predefined visual styles creates a series of informative signs. Each sign has a specific size and format (related to the wall where it is placed) and contents. Some of them must have pictograms (e.g. toilet signs). The signs should be exported in an editable file format since the design studio responsible for the final signage wants to fine-tune them if necessary.  The signs should be exported also in high-quality print format.
 
-***&nbsp;
+&nbsp;
 
 # 5 | Kamil Velez
 

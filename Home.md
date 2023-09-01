@@ -12,9 +12,9 @@ The designed [users' stories and scenarios]() clarify the archetypical uses for 
 
 `evo-poster` do this by: 
 
-- [ 🚧 ] using an emotional-recognition approach able __to identify the emotions related to input text__ (either to global level or line) and __identify the most important parts__ of the given considering, that the most important parts of the content were that have more emotions related to it;
-- [ ⚠️ ] __generating poster designs__ (composed of imagery and text) and allowing the modification of their visual features in a dedicated interface; 
-- [ ⚠️ ] __evolve the visual features of posters__ taking into consideration a set of typographic aesthetical measures and semantics of text.
+- using an emotional-recognition approach able __to identify the emotions related to input text__ (either to global level or line) and __identify the most important parts__ of the given considering, that the most important parts of the content were that have more emotions related to it;
+- generating poster designs__ (composed of imagery and text) and allowing the modification of their visual features in a dedicated interface; 
+- evolve the visual features of posters__ taking into consideration a set of typographic aesthetical measures and semantics of text.
 
 ### Tentative System workflow
 The development of the proposed system comprises the development of four modules:
